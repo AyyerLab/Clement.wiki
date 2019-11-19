@@ -19,10 +19,10 @@ The easiest and recommended way to install the program is via the python package
      ```bash
      $ pip install virtualenv # If it is not installed already
      $ cd project_directory # Directory where you want to install the package
-     $ virtualenv clement
-     $ source clement/bin/activate
+     $ virtualenv venv
+     $ source venv/bin/activate
      ```
-     Once again, `clement` is the name of the environment. To leave the environment, use
+     To leave the environment, use
      ```
      $ deactivate
      ```
