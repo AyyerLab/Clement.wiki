@@ -7,7 +7,7 @@ The easiest and recommended way to install the program is via the python package
 
    - If you have Anaconda already installed, use the following commands:
      ```bash
-     $ conda create -n clement python=3
+     $ conda create -n clement python=3.7 pip
      $ conda activate clement
      ```
      where `clement` is the name of the environment, but you can choose whatever name you like. To leave the environment use the command
