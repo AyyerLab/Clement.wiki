@@ -1,5 +1,5 @@
 ## Version v0.1.6
-*Fixed bugs regarding single EM images
+* Fixed bugs regarding single EM images
 *Solarized theme added
 
 ## Version v0.1.5
