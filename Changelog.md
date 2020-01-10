@@ -1,3 +1,6 @@
+## Version v0.1.7 - Version v0.1.9
+* Allow saving/loading of projects
+
 ## Version v0.1.6
 * Fixed bugs regarding loading of single EM images
 * Solarized theme added
