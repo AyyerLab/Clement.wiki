@@ -38,16 +38,21 @@ Instructions for semi-automatic alignment of FM and EM images based on observabl
 
    ![FM FIB][fm_fib]
 
- * In order to do a FM-FIB correlation, one has to know the three-dimensional bead positions in the FM stack. Press 'Show peaks' on the FM side to calculate and show the bead positions. Unselect the button if you like.
+ * In order to do a FM-FIB correlation, one has to know the three-dimensional bead positions in the FM stack. Press 'Show peaks' on the FM side to calculate and show the bead positions. Uncheck the button if you like.
+
+   ![Peaks][peaks_combined]
+
  * You can visually retrieve the z-position of the beads when you click the 'Z mapping' button. It will encode the z-position as different colors. Usually the tilt of the sample grid is larger than the height variations of the sample itself. This effect then appears as a color gradient throughout the image. You can correct for this by selecting the 'Remove tilt effect' check box.
 
-   ![zmapping][z_mapping]  ![No tilt][no_tilt]
+   ![Z mapping][tilt_combined]
 
  * You can now click the 'Select points of interest button'. It is very important that, at this stage of the correlation procedure, you select beads in the FM image and do not click at random positions. Otherwise the z-position is not calculated correctly and the correlation will fail! 
 
  * Select enough beads throughout the entire ROI of the FM but make sure that the beads are within the FOV of the FIB image (which is usually much smaller than the FOV of the FM image)
 
  * Move the points in the FIB image to the corresponding beads. It can happen that some beads in the FM are not visible in the FIB image. They can be below the surface or hidden by other objects. If so, delete the point find a better bead.
+
+    ![Beads][points]
 
  * (Optional) Specify the bead size in microns and click 'Auto-optimize'. This will fit circles with the correct bead size to the beads in the FIB image. For the majority of the beads this is expected to work well but for some the fitting can be a bit off. If so, adjust the positions manually.
 
@@ -66,5 +71,8 @@ Instructions for semi-automatic alignment of FM and EM images based on observabl
 
 [load2]: https://github.com/kartikayyer/Clement/blob/master/images/2d_corr.png
 [fm_fib]: https://github.com/kartikayyer/Clement/blob/master/images/fm_fib.png
-[z_mapping]: https://github.com/kartikayyer/Clement/blob/master/images/zmapping.png
-[no_tilt]: https://github.com/kartikayyer/Clement/blob/master/images/no_tilt.png
+[peaks_combined]: https://github.com/kartikayyer/Clement/blob/master/images/peaks_combined.png
+[tilt_combined]: https://github.com/kartikayyer/Clement/blob/master/images/combined_tilt.png
+[points]: https://github.com/kartikayyer/Clement/blob/master/images/points.png
+[circles]: https://github.com/kartikayyer/Clement/blob/master/images/fit.png
+[err]: https://github.com/kartikayyer/Clement/blob/master/images/error.png
