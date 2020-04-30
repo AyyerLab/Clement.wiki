@@ -26,6 +26,15 @@ Instructions for semi-automatic alignment of FM and EM images based on observabl
  
    You can export the merged image, and soon you will be able to select points and export their stage positions on the EM image to collect high magnification data.
 
+# 3D
+ * Load the FM stack and the SEM image in the SEM tab.
+ * Draw the grid squares and transform and align the images (as described for the 2D case above)
+ * Go to the FIB tab on the EM side and load the FIB image. Transpose if necessary.
+ * Specifiy the sigma angle for the FIB device
+ * You can then calculate the grid square in the FIB projection now. It will most likely appear at a wrong    position because of different field-of-views of the SEM and the FIB. You can roughly align the grid square by specifying the x- and y-shift.
+
+
+
 [load]: https://github.com/kartikayyer/Clement/blob/master/images/load_images.png
 [slice]: https://github.com/kartikayyer/Clement/blob/master/images/select_slices.png
 [grid]: https://github.com/kartikayyer/Clement/blob/master/images/grid_transform.png
