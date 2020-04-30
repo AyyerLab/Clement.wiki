@@ -16,6 +16,8 @@ Instructions for semi-automatic alignment of FM and EM images based on observabl
  
    As you can see, the points do not match very well. But the cyan points are movable, so drag them to be match the FM points as close as you can. Feel free to zoom in. You can also select more points in other parts of the image to improve precision and be less sensitive to a single point being misaligned.
  
+ * (Optional) Specify the bead size in microns and click 'Auto-optimize'. This will fit circles with the correct bead size to the beads in the EM image. For the majority of the beads this is expected to work well but for some the fitting can be a bit off. If so, adjust the positions manually.
+
  * Once you are done, uncheck 'Select points of interest' and click 'Refinement'. You can select points again to see how well the refinement worked and repeat the previous step as many times.
    ![Refined alignment][refine]
  
