@@ -1,7 +1,5 @@
 Instructions for semi-automatic alignment of FM and EM images based on observable features are described below.
 
-# 2D 
-
  * Open the GUI and load the FM image stack and EM montage. Assemble the EM montage.
    ![Load images][load]
    You can zoom and pan the image using the mouse and adjust the color scale using the bars on the right of each image. For the FM image, you can also choose which color channels to show and modify the color of each channel by clicking the square with the colors.
