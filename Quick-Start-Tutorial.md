@@ -36,12 +36,12 @@ Instructions for semi-automatic alignment of FM and EM images based on observabl
  * Specifiy the sigma angle for the FIB device
  * You can then calculate the grid square in the FIB projection now. It will most likely appear at a wrong    position because of different field-of-views of the SEM and the FIB. You can roughly align the grid square by specifying the x- and y-shift.
 
-   ![Load images][load]
+   ![FM FIB][fm_fib]
 
  * In order to do a FM-FIB correlation, one has to know the three-dimensional bead positions in the FM stack. Press 'Show peaks' on the FM side to calculate and show the bead positions. Unselect the button if you like.
  * You can visually retrieve the z-position of the beads when you click the 'Z mapping' button. It will encode the z-position as different colors. Usually the tilt of the sample grid is larger than the height variations of the sample itself. This effect then appears as a color gradient throughout the image. You can correct for this by selecting the 'Remove tilt effect' check box.
 
-   ![Load images][load]
+   ![zmapping][z_mapping]  ![No tilt][no_tilt]
 
  * You can now click the 'Select points of interest button'. It is very important that, at this stage of the correlation procedure, you select beads in the FM image and do not click at random positions. Otherwise the z-position is not calculated correctly and the correlation will fail! 
 
@@ -63,7 +63,8 @@ Instructions for semi-automatic alignment of FM and EM images based on observabl
 [points]: https://github.com/kartikayyer/Clement/blob/master/images/select_points.png
 [refine]: https://github.com/kartikayyer/Clement/blob/master/images/refine.png
 [merge]: https://github.com/kartikayyer/Clement/blob/master/images/merge_popup.png
+
 [load2]: https://github.com/kartikayyer/Clement/blob/master/images/2d_corr.png
-[load2]: https://github.com/kartikayyer/Clement/blob/master/images/2d_corr.png
-[load2]: https://github.com/kartikayyer/Clement/blob/master/images/2d_corr.png
-[load2]: https://github.com/kartikayyer/Clement/blob/master/images/2d_corr.png
+[fm_fib]: https://github.com/kartikayyer/Clement/blob/master/images/fm_fib.png
+[z_mapping]: https://github.com/kartikayyer/Clement/blob/master/images/zmapping.png
+[no_tilt]: https://github.com/kartikayyer/Clement/blob/master/images/no_tilt.png
