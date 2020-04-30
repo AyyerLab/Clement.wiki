@@ -36,6 +36,9 @@ Instructions for semi-automatic alignment of FM and EM images based on observabl
 
    ![Error dist][err]
 
+ * Once you are satisfied with the point-wise alignment, you can click 'Merge' on the FM side. This produces a popup window showing the merged image where the EM image is now shown as an extra color channel.
+  
+
 [load2]: https://github.com/kartikayyer/Clement/blob/master/images/2d_corr.png
 [fm_fib]: https://github.com/kartikayyer/Clement/blob/master/images/fm_fib.png
 [peaks_combined]: https://github.com/kartikayyer/Clement/blob/master/images/peaks_combined.png
