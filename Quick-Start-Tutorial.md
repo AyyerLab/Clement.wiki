@@ -33,6 +33,9 @@ Instructions for semi-automatic alignment of FM and EM images based on observabl
  * Specifiy the sigma angle for the FIB device
  * You can then calculate the grid square in the FIB projection now. It will most likely appear at a wrong    position because of different field-of-views of the SEM and the FIB. You can roughly align the grid square by specifying the x- and y-shift.
 
+ * In order to do a FM-FIB correlation, one has to know the three-dimensional peak positions in the FM stack. Press 
+
+
 
 
 [load]: https://github.com/kartikayyer/Clement/blob/master/images/load_images.png
