@@ -44,5 +44,5 @@ Instructions for semi-automatic alignment of FM and EM images based on observabl
 [peaks_combined]: https://github.com/kartikayyer/Clement/blob/master/images/peaks_combined.png
 [tilt_combined]: https://github.com/kartikayyer/Clement/blob/master/images/combined_tilt.png
 [points2]: https://github.com/kartikayyer/Clement/blob/master/images/points.png
-[circles]: https://github.com/kartikayyer/Clement/blob/master/images/fit.png
+[fit]: https://github.com/kartikayyer/Clement/blob/master/images/fit.png
 [err]: https://github.com/kartikayyer/Clement/blob/master/images/error.png
