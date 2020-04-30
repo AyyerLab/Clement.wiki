@@ -52,15 +52,15 @@ Instructions for semi-automatic alignment of FM and EM images based on observabl
 
  * Move the points in the FIB image to the corresponding beads. It can happen that some beads in the FM are not visible in the FIB image. They can be below the surface or hidden by other objects. If so, delete the point find a better bead.
 
-    ![Beads][points]
+    ![Beads][points2]
 
  * (Optional) Specify the bead size in microns and click 'Auto-optimize'. This will fit circles with the correct bead size to the beads in the FIB image. For the majority of the beads this is expected to work well but for some the fitting can be a bit off. If so, adjust the positions manually.
 
-   ![Load images][load]
+   ![Fit beads][fit]
 
  * Once you are done, uncheck the 'Select points of interest button' and click 'Refinement'. This will recalculate the grid box the in FIB image. The refinement precision is shown on the FIB side. You can click 'Show error distribution' to have a look at the refinement errors for all the beads you selected before.
 
-   ![Load images][load]
+   ![Error dist][err]
 
 [load]: https://github.com/kartikayyer/Clement/blob/master/images/load_images.png
 [slice]: https://github.com/kartikayyer/Clement/blob/master/images/select_slices.png
@@ -73,6 +73,6 @@ Instructions for semi-automatic alignment of FM and EM images based on observabl
 [fm_fib]: https://github.com/kartikayyer/Clement/blob/master/images/fm_fib.png
 [peaks_combined]: https://github.com/kartikayyer/Clement/blob/master/images/peaks_combined.png
 [tilt_combined]: https://github.com/kartikayyer/Clement/blob/master/images/combined_tilt.png
-[points]: https://github.com/kartikayyer/Clement/blob/master/images/points.png
+[points2]: https://github.com/kartikayyer/Clement/blob/master/images/points.png
 [circles]: https://github.com/kartikayyer/Clement/blob/master/images/fit.png
 [err]: https://github.com/kartikayyer/Clement/blob/master/images/error.png
