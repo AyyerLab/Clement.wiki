@@ -1,5 +1,5 @@
 Instructions for semi-automatic alignment of FM and EM images based on observable features are described below.
-*It is recommended to read the 2D tutorial first!*
+**It is recommended to read the 2D tutorial first!**
 
  * Load the FM stack and the SEM image in the SEM tab.
  * Draw the grid squares and transform and align the images (as described for the 2D case above)
