@@ -63,4 +63,7 @@ Instructions for semi-automatic alignment of FM and EM images based on observabl
 [points]: https://github.com/kartikayyer/Clement/blob/master/images/select_points.png
 [refine]: https://github.com/kartikayyer/Clement/blob/master/images/refine.png
 [merge]: https://github.com/kartikayyer/Clement/blob/master/images/merge_popup.png
-[load2]: https://github.com/kartikayyer/Clement/images/2d_corr.png
+[load2]: https://github.com/kartikayyer/Clement/blob/master/images/2d_corr.png
+[load2]: https://github.com/kartikayyer/Clement/blob/master/images/2d_corr.png
+[load2]: https://github.com/kartikayyer/Clement/blob/master/images/2d_corr.png
+[load2]: https://github.com/kartikayyer/Clement/blob/master/images/2d_corr.png
