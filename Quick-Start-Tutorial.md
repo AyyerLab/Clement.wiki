@@ -30,7 +30,7 @@ Instructions for semi-automatic alignment of FM and EM images based on observabl
  * Load the FM stack and the SEM image in the SEM tab.
  * Draw the grid squares and transform and align the images (as described for the 2D case above)
 
-   ![Load2][load2]
+   ![Load images][load2]
 
  * Go to the FIB tab on the EM side and load the FIB image. Transpose if necessary.
  * Specifiy the sigma angle for the FIB device
