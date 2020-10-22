@@ -42,7 +42,7 @@ Here are the instructions to install the program from source using Anaconda to r
  * Download [Miniconda](https://docs.conda.io/en/latest/miniconda.html) if you do not already have it.
  * Clone this repository
  ```
- $ git clone https://github.com/kartikayyer/Clement.git
+ $ git clone https://github.com/AyyerLab/Clement.git
  $ cd Clement
  ```
  * Create a conda environment using the environment.yml file provided:
